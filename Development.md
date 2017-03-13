@@ -18,3 +18,22 @@
 * License: MIT
 * Fairly small community
 * Actively maintained
+
+
+### Math Libraries
+* Eigen
+* glm
+* Armadillo
+
+
+### Testing
+* Google test framework
+
+
+## Conventions
+* Class declaration: CammelCaseWithLeadingCase
+* Class instance: cammelCase
+* Member varibles: Prefix with m_
+* Member whatever: cammelCase
+* Getter: Just the name like double temperature(void)
+* Setter: void setTemperature(double temperature)
