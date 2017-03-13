@@ -1,7 +1,7 @@
 # Libraries etc
 ## Graphics and event loop
 * [sdl](http://www.libsdl.org/)
-* [Widgets](https://github.com/ocornut/imgui)
+* [imgui](https://github.com/ocornut/imgui): Immediate Mode Graphical User interface
 
 ## Inter-process communication
 ### [zeromq](http://zeromq.org/)
