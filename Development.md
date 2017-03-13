@@ -20,14 +20,12 @@
 * Actively maintained
 
 
-### Math Libraries
-* Eigen
-* glm
-* Armadillo
+### Linear algebra library
+* [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
 
 ### Testing
-* Google test framework
+* [gtest](https://github.com/google/googletest): An [XUnit](https://en.wikipedia.org/wiki/XUnit) testing framework from Goggle.
 
 
 ## Conventions
