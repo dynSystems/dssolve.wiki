@@ -1,0 +1,20 @@
+# Libraries etc
+## Graphics and event loop
+* [sdl](http://www.libsdl.org/)
+
+## Inter-process communication
+### [zeromq](http://zeromq.org/)
+* [Interfaces](http://zeromq.org/bindings:_start): C, C++, R()
+* [Intro Gudio](http://zguide.zeromq.org/page:all)
+* License LGPL, but we are allowed to [link to closed source](http://zeromq.org/area:faq#toc4)
+* Large community
+* Actively maintained
+* Easiy API
+
+
+### [nanomsg](http://nanomsg.org/index.html)
+* [Interfaces](http://nanomsg.org/documentation.html): C, C++, R
+* [Intro Gudio](http://tim.dysinger.net/posts/2013-09-16-getting-started-with-nanomsg.html)
+* License: MIT
+* Fairly small community
+* Actively maintained
