@@ -32,11 +32,14 @@
 ## Computer algebra systems
 ### Kernel based
 * [FriCAS](https://en.wikipedia.org/wiki/FriCAS)
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Maxima](https://en.wikipedia.org/wiki/Maxima_(software))
+* [giac/xcas](http://www-fourier.ujf-grenoble.fr/~parisse/giac.html)
+* [Yacas](https://en.wikipedia.org/wiki/Yacas)
+
+### API based
+* [SymbolicC++](http://issc.uj.ac.za/symbolic/symbolic.html)
+* [GiNaC](https://en.wikipedia.org/wiki/GiNaC)
+* [giac/xcas](http://www-fourier.ujf-grenoble.fr/~parisse/giac.html)
 
 
 
