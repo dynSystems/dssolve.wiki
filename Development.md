@@ -24,9 +24,20 @@
 ### Linear algebra library
 * [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
-
 ### Testing
 * [gtest](https://github.com/google/googletest): An [XUnit](https://en.wikipedia.org/wiki/XUnit) testing framework from Goggle.
+
+
+
+## Computer algebra systems
+### Kernel based
+* [FriCAS](https://en.wikipedia.org/wiki/FriCAS)
+* []()
+* []()
+* []()
+* []()
+* []()
+
 
 
 ## Conventions
@@ -36,3 +47,4 @@
 * Member whatever: cammelCase
 * Getter: Just the name like double temperature(void)
 * Setter: void setTemperature(double temperature)
+* All lower case filenames
