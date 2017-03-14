@@ -40,14 +40,3 @@
 * [SymbolicC++](http://issc.uj.ac.za/symbolic/symbolic.html)
 * [GiNaC](https://en.wikipedia.org/wiki/GiNaC)
 * [giac/xcas](http://www-fourier.ujf-grenoble.fr/~parisse/giac.html)
-
-
-
-## Conventions
-* Class declaration: CammelCaseWithLeadingCase
-* Class instance: cammelCase
-* Member varibles: Prefix with m_
-* Member whatever: cammelCase
-* Getter: Just the name like double temperature(void)
-* Setter: void setTemperature(double temperature)
-* All lower case filenames
