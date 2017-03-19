@@ -6,3 +6,5 @@
 [How to document source code](How-to-document-source-code)
 
 [Development](Development)
+
+[Solver](Solver)
