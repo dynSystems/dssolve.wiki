@@ -2,6 +2,7 @@
 * [sdl](http://www.libsdl.org/)
 * [imgui](https://github.com/ocornut/imgui): Immediate Mode Graphical User interface
 
+
 ## Inter-process communication, [zeromq](http://zeromq.org/)
 * [Interfaces](http://zeromq.org/bindings:_start): C, C++, R()
 * [Intro Gudio](http://zguide.zeromq.org/page:all)
@@ -10,10 +11,10 @@
 * Actively maintained
 * Easiy API
 
+
 ## Linear algebra library
 * [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
 
-
-# Computer algebra systems
+## Computer algebra systems
 * [SymbolicC++](http://issc.uj.ac.za/symbolic/symbolic.html)
