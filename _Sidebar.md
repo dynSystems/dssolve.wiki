@@ -1,9 +1,7 @@
 # Overview
 [Home](home)
 
-[Coding style](Coding-style)
-
-[How to document source code](How-to-document-source-code)
+[Coding style](Coding-style and documentation)
 
 [Development](Development)
 
