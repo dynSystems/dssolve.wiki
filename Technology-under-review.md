@@ -12,10 +12,6 @@
 * https://developers.google.com/protocol-buffers/docs/cpptutorial
 
 
-## Solver
-Ceres from google
-http://ceres-solver.org/index.html
-
 ## Computer algebra systems
 ### Kernel based
 * [FriCAS](https://en.wikipedia.org/wiki/FriCAS)
