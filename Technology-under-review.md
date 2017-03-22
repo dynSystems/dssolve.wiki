@@ -6,10 +6,10 @@
 * http://stackoverflow.com/questions/25853676/best-way-to-use-google-protocol-bufferprotobuf-with-matlab
 
 **R**
-https://cran.r-project.org/web/packages/RProtoBuf/index.html
+* https://cran.r-project.org/web/packages/RProtoBuf/index.html
 
 **C++**
-https://developers.google.com/protocol-buffers/docs/cpptutorial
+* https://developers.google.com/protocol-buffers/docs/cpptutorial
 
 
 ## Solver
