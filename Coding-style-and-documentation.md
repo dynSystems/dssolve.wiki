@@ -1,4 +1,4 @@
-# Coding style
+## Coding style
 * Class declaration: CammelCaseWithLeadingCase
 * Class instance: cammelCase
 
@@ -18,8 +18,8 @@ class widget
 * Filenames all lower case
 
 
-# Documentation of source code
-## Interface documentation: declatarions of classes and functions
+## Documentation of source code
+### Interface documentation: declatarions of classes and functions
 
 Document the interface as
 
@@ -31,5 +31,5 @@ Document the interface as
 *@param p2 Parameter two
 */
 
-## Non-interface comments
+### Non-interface comments
 For documenting stuff not part of the interface like private members etc, use c-syle comments //.
