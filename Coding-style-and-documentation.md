@@ -31,5 +31,5 @@ Document the interface as
 *@param p2 Parameter two
 */
 
-# Non-interface comments
+## Non-interface comments
 For documenting stuff not part of the interface like private members etc, use c-syle comments //.
