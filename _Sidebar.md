@@ -3,6 +3,6 @@
 
 [Coding style and documentation](Coding-style-and-documentation)
 
-[Solver](Solver)
+[Dependency](Dependency)
 
 [Meetings](Meetings)
