@@ -6,3 +6,4 @@
 * Pair programming per platform
 * Pairs for code review
 * Error handling, exceptions vs. flags
+* Error reporting: command line, log file, ...
