@@ -2,24 +2,21 @@
 * Class declaration: CammelCaseWithLeadingCase
 * Class instance: cammelCase
 
-* Member varibles: Prefix with m_
+* Private member varibles: Prefix with m_
 * Member whatever: cammelCase
 
 * Getter: Just the name like double temperature(void)
 * Setter: void setTemperature(double temperature)
 
-* Hanging braces
-class widget
-{
-...
-}
-* Indentation: tabs, two spaces wide
-
 * Filenames all lower case
+
+* Run clang-format on your files to get spacing right. The clang-format configuration file is provided with the source code.
 
 
 ## Documentation of source code
-### Interface documentation: declatarions of classes and functions
+Documentation of top-level objects, classes, enums etc. is done in the header file. Everything else is documented in the implementation file. We want to keep the headers as clutter-free as possible.
+
+### Interface documentation
 
 Document the interface as
 
