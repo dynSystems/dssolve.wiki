@@ -13,7 +13,7 @@
 
 This has the following advantages
 
-* Great freedom for the [User Interface](##User Interface)
+* Great freedom for the [User Interface](user-interface)
 
 * Remote machines can be controlled from a local desktop or laptop
 
