@@ -1,5 +1,3 @@
-# Concept and design
-
 [dssolve](https://github.com/dynSystems/dssolve) is a _kernel_ written in modern C++. it provides functionality required to model and analyze dynamic systems based on ordinary differential equations. This page explains the hows and whys of the [dssolve](https://github.com/dynSystems/dssolve) design.
 
 ## Concept
@@ -29,6 +27,5 @@ This has the following advantages
 Since the communication with [dssolve](https://github.com/dynSystems/dssolve) is message based, an environment in want to work with [dssolve](https://github.com/dynSystems/dssolve) simply needs to implement the message passing interface.
 
 
-Message passing system
-======================
-Since the kernel and the modeling environment run as two independent processes possibly on different machines, they need a way to communicate. This communication is message based. Think of it as two processes sending e-mail to each other. The message passing system we use if [zeromq](http://zeromq.org/) or zmq for short. zmq is data-type agnostic. Therefore, messages carry binary payload. [dssolve](https://github.com/dynSystems/dssolve) provides an easy way to serialize arbitraty C++ types and classes.
+## Message passing system
+Since the kernel and the modeling environment run as two independent processes possibly on different machines, they need a way to communicate. This communication is message based. Think of it as two processes sending e-mail to each other. The message passing system we use if [zeromq](http://zeromq.org/) or zmq for short. zmq is data-type agnostic. Therefore, messages carry binary payload. [dssolve](https://github.com/dynSystems/dssolve) provides an easy way to serialize arbitrary C++ types and classes.
