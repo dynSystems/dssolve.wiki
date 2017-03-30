@@ -1,5 +1,5 @@
 # Past meetings
-## 30.03, 10:30, Skype: Kick-Off: Agenda
+## 30.03: Agenda
 * Pair programming per platform
 * Pairs for code review
 * Error handling, exceptions vs. flags
