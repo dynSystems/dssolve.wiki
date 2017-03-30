@@ -40,15 +40,25 @@ Serialization is implemented in the classes [Packer](packer) for creating an mes
 Create a massage and hand it over to the message passing system
 
 **Interface**
-* `Packer::Packer()`: Create an empty Packer object
+* `Packer::Packer()`
 
-* `void Packer::append(const std::vector<F>& payload)`: Append a packet to the message stored in the Packer. The payload can be of any type `F`, as long as `F` is registered with the serialization system.
+   Create an empty Packer object
 
-* `void Packer::dispatch(const Purpose& purpose)`: Dispatch a message to the message passing system. Each message indicates in its envelope its purpose. This can help the receiving side to decide what to do with the massage.
+* `void Packer::append(const std::vector<F>& payload)`
 
-* `std::vector<dss::byte> Packer::extract(const Purpose& purpose)`: Extract the current message from the Packer.
+   Append a packet to the message stored in the Packer. The payload can be of any type `F`, as long as `F` is registered with the serialization system.
 
-* `void Packer::reset()`: Remove all currently loaded packet from the Packer.
+* `void Packer::dispatch(const Purpose& purpose)`
+
+   Dispatch a message to the message passing system. Each message indicates in its envelope its purpose. This can help the receiving side to decide what to do with the massage.
+
+* `std::vector<dss::byte> Packer::extract(const Purpose& purpose)`
+
+   Extract the current message from the Packer.
+
+* `void Packer::reset()`
+
+   Remove all currently loaded packet from the Packer.
 
 ***
 
@@ -56,18 +66,24 @@ Create a massage and hand it over to the message passing system
 Unpack packets from a message into std containers.
 
 **Interface**
-* `Unpacker::Unpacker()`: Create an empty Unpacker object.
+* `Unpacker::Unpacker()`
 
-* `template<typename F> std::vector<F> Unpacker::get(std::size_t idx)`: On packing, the type information of a packet is lost. Therefore, this get function needs to be informed about the data type it is about to extract. This is done by specifying its template parameter `F`. The type information is stored in the Unpacker on `load`ing a message.
+   Create an empty Unpacker object.
 
-* `void Unpacker::load (const std::vector<dss::byte>& message)`: Load a message into the Unpacker and construct the table of content of the message.
+* `template<typename F> std::vector<F> Unpacker::get(std::size_t idx)`
 
-***
+   On packing, the type information of a packet is lost. Therefore, this get function needs to be informed about the data type it is about to extract. This is done by specifying its template parameter `F`. The type information is stored in the Unpacker on `load`ing a message.
 
-## Equation
+* `void Unpacker::load (const std::vector<dss::byte>& message)`
 
-## Model
+   Load a message into the Unpacker and construct the table of content of the message.
 
-## 
+## ODE setup and manipulation
+
+### Equation
+
+### Model
+
+## Solutions of the system and sensitivities
 
 ## Solver
