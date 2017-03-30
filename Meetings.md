@@ -7,3 +7,6 @@
 * Pairs for code review
 * Error handling, exceptions vs. flags
 * Error reporting: command line, log file, ...
+
+* Needs for symbolics
+* Interface solver base class
