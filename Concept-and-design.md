@@ -40,7 +40,7 @@ Serialization is implemented in the classes [Packer](packer) for creating an mes
 Create a massage and hand it over to the message passing system
 
 **Interface**
-* `Packer()`: Create an empty Packer object
+* `Packer::Packer()`: Create an empty Packer object
 
 * `void Packer::append(const std::vector<F>& payload)`: Append a packet to the message stored in the Packer. The payload can be of any type `F`, as long as `F` is registered with the serialization system.
 
@@ -53,7 +53,16 @@ Create a massage and hand it over to the message passing system
 ***
 
 ### Unpacker
+Unpack packets from a message into std containers.
 
+**Interface**
+* `Unpacker::Unpacker()`: Create an empty Unpacker object.
+
+* `template<typename F> std::vector<F> Unpacker::get(std::size_t idx)`: On packing, the type information of a packet is lost. Therefore, this get function needs to be informed about the data type it is about to extract. This is done by specifying its template parameter `F`. The type information is stored in the Unpacker on `load`ing a message.
+
+* `void Unpacker::load (const std::vector<dss::byte>& message)`: Load a message into the Unpacker and construct the table of content of the message.
+
+***
 
 ## Equation
 
