@@ -1,5 +1,6 @@
 # Past meetings
-## 30.03: Agenda
+## 30.03.2017, Phone
+### Agenda
 * Pair programming per platform
 * Pairs for code review
 * Error handling, exceptions vs. flags
@@ -8,7 +9,10 @@
 * Needs for symbolics
 * Interface solver base class
 
-## Results
+### Participants
+* Jan, Paul, Daniel, Marcus, Wolfgang
+
+### Results
 * Write up requirements. (Daniel, Wolfgang)
 
 # Upcomming meetings
