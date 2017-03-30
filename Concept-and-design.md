@@ -28,4 +28,4 @@ Since the communication with [dssolve](https://github.com/dynSystems/dssolve) is
 
 
 ## Message passing system
-Since the kernel and the modeling environment run as two independent processes possibly on different machines, they need a way to communicate. This communication is message based. Think of it as two processes sending e-mail to each other. The message passing system we use if [zeromq](http://zeromq.org/) or zmq for short. zmq is data-type agnostic. Therefore, messages carry binary payload. [dssolve](https://github.com/dynSystems/dssolve) provides an easy way to serialize arbitrary C++ types and classes.
+Since the kernel and the modeling environment run as two independent processes possibly on different machines, they need a way to communicate. This communication is message based. Think of it as two processes sending e-mail to each other. The message passing system [dssolve](https://github.com/dynSystems/dssolve) uses is [zeromq](http://zeromq.org/) or zmq for short. zmq is data-type agnostic. Therefore, messages carry binary payload. [dssolve](https://github.com/dynSystems/dssolve) provides an easy way to serialize arbitrary C++ types and classes.
