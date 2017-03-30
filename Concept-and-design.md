@@ -1,6 +1,6 @@
 [dssolve](https://github.com/dynSystems/dssolve) is a _kernel_ written in modern C++. it provides functionality required to model and analyze dynamic systems based on ordinary differential equations. This page explains the hows and whys of the [dssolve](https://github.com/dynSystems/dssolve) design.
 
-## Concept
+# Concept
 [dssolve](https://github.com/dynSystems/dssolve) is a _kernel_. This means
 
 * it runs as a separate process
@@ -29,3 +29,36 @@ Since the communication with [dssolve](https://github.com/dynSystems/dssolve) is
 
 ## Message passing system
 Since the kernel and the modeling environment run as two independent processes possibly on different machines, they need a way to communicate. This communication is message based. Think of it as two processes sending e-mail to each other. The message passing system [dssolve](https://github.com/dynSystems/dssolve) uses is [zeromq](http://zeromq.org/) or zmq for short. zmq is data-type agnostic. Therefore, messages carry binary payload. [dssolve](https://github.com/dynSystems/dssolve) provides an easy way to serialize arbitrary C++ types and classes.
+
+
+# Design
+
+## Serialization and message passing
+Serialization is implemented in the classes [Packer](packer) for creating an message and [Unpacker](unpacker) for extracting data from a message.
+
+### Packer
+Create a massage and hand it over to the message passing system
+
+**Interface**
+* `Packer()`: Create an empty Packer object
+
+* `void Packer::append(const std::vector<F>& payload)`: Append a packet to the message stored in the Packer. The payload can be of any type `F`, as long as `F` is registered with the serialization system.
+
+* `void Packer::dispatch(const Purpose& purpose)`: Dispatch a message to the message passing system. Each message indicates in its envelope its purpose. This can help the receiving side to decide what to do with the massage.
+
+* `std::vector<dss::byte> Packer::extract(const Purpose& purpose)`: Extract the current message from the Packer.
+
+* `void Packer::reset()`: Remove all currently loaded packet from the Packer.
+
+***
+
+### Unpacker
+
+
+## Equation
+
+## Model
+
+## 
+
+## Solver
