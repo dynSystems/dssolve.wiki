@@ -1,5 +1,7 @@
 ## Graphics and event loop
 * [sdl](http://www.libsdl.org/)
+* [nanogui](https://github.com/wjakob/nanogui)
+* [nanovg](https://github.com/memononen/nanovg)
 * [imgui](https://github.com/ocornut/imgui): Immediate Mode Graphical User interface
 
 
