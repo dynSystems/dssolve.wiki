@@ -1,6 +1,5 @@
 # Overview
-
-:ref:`home`
+[Home](home)
 
 [Coding style and documentation](Coding-style-and-documentation)
 
