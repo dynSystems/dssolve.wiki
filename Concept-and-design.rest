@@ -1,7 +1,6 @@
-==================
-Concept and design
-==================
-`dssolve <https://github.com/dynSystems/dssolve>`_ is a *kernel* written in modern C++. it provides functionality required to model and analyze dynamic systems based on ordinary differential equations. This page explains the hows and whys of the `dssolve' <https://github.com/dynSystems/dssolve>`_ design.
+# Concept and design
+
+[dssolve](https://github.com/dynSystems/dssolve) is a *kernel* written in modern C++. it provides functionality required to model and analyze dynamic systems based on ordinary differential equations. This page explains the hows and whys of the `dssolve' <https://github.com/dynSystems/dssolve>`_ design.
 
 
 *******
