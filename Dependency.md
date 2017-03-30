@@ -1,8 +1,7 @@
 ## Graphics and event loop
-* [sdl](http://www.libsdl.org/)
-* [nanogui](https://github.com/wjakob/nanogui)
-* [nanovg](https://github.com/memononen/nanovg)
-* [imgui](https://github.com/ocornut/imgui): Immediate Mode Graphical User interface
+* [sdl](http://www.libsdl.org/): eventloop and input
+* [nanogui](https://github.com/wjakob/nanogui): widget library
+* [nanovg](https://github.com/memononen/nanovg): vector graphics rendering library
 
 
 ## Inter-process communication, [zeromq](http://zeromq.org/)
