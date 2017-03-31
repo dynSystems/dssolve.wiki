@@ -36,7 +36,7 @@ Since the kernel and the modeling environment run as two independent processes p
 ## Serialization and message passing
 Serialization is implemented in the classes [Packer](packer) for creating an message and [Unpacker](unpacker) for extracting data from a message.
 
-### Packer
+### Packer, implemented
 Create a massage and hand it over to the message passing system
 
 **Interface**
@@ -62,7 +62,7 @@ Create a massage and hand it over to the message passing system
 
 ***
 
-### Unpacker
+### Unpacker, implemented
 Unpack packets from a message into std containers.
 
 **Interface**
@@ -80,10 +80,10 @@ Unpack packets from a message into std containers.
 
 ## ODE setup and manipulation
 
-### Equation
+### Equation, draft
 
-### Model
+### Model, draft
 
 ## Solutions of the system and sensitivities
 
-### Solver
+### Solver, draft
